@@ -1,0 +1,42 @@
+name: local_music
+description: 本地音乐播放器 - 支持 Windows/Android/HarmonyOS
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 音频播放
+  just_audio: ^0.9.38
+  audio_service: ^0.18.13
+
+  # 文件选择 & 路径
+  file_picker: ^8.0.0
+  path_provider: ^2.1.2
+
+  # 权限管理
+  permission_handler: ^11.3.0
+
+  # 本地数据库
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # 状态管理
+  provider: ^6.1.1
+
+  # UI 增强
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
